@@ -2,8 +2,6 @@
 
 A hands-on SOC lab built to simulate attack scenarios, collect endpoint telemetry, and investigate security events using Wazuh, Sysmon, Kali Linux and Windows.
 
-> **Disclaimer:** all simulations were performed against systems I own, inside an isolated internal network.
-
 ## 1. Lab Architecture
 
 ![Lab Architecture](screenshots/lab-architecture.png)
@@ -80,3 +78,5 @@ The following exercises were performed in the isolated lab environment. Each rep
 - MITRE ATT&CK mapping
 - VirtualBox networking (Internal Network, NAT, port forwarding)
 - Linux and Windows administration
+
+> **Disclaimer:** all simulations were performed against systems I own, inside an isolated internal network.
