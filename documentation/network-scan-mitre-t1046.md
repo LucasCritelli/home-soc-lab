@@ -9,19 +9,19 @@ Identify exposed network services on a Windows 10 endpoint using Nmap.
 
 An initial `nmap -sS -sV -O 192.168.100.30` scan returned all 1000 scanned ports as filtered (no response), indicating the Windows Firewall was blocking inbound probes by default.
 
-![Initial scan: all ports filtered](screenshots/documentationprints/nmap-all-ports-filtered.png)
+![Initial scan: all ports filtered](screenshots/nmap-all-ports-filtered.png)
 
 ### 2. Opening a Test Port
 
 To observe the detection pipeline end-to-end, an inbound firewall rule was created on the Windows endpoint to allow TCP/8080 (`New-NetFirewallRule -DisplayName "SOC-LAB TCP 8080" -Direction Inbound -Protocol TCP -LocalPort 8080 -Action Allow`), intentionally exposing one service for the test.
 
-![Firewall rule opening TCP/8080](screenshots/documentationprints/firewall-rule-port-8080.png)
+![Firewall rule opening TCP/8080](screenshots/firewall-rule-port-8080.png)
 
 ### 3. Port Found Open
 
 A follow-up scan identified TCP/8080 as open, running Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP), with Nmap's OS fingerprinting guessing a Windows 10/11/Server 2019 host.
 
-![TCP/8080 identified as open](screenshots/documentationprints/nmap-port-8080-open.png)
+![TCP/8080 identified as open](screenshots/nmap-port-8080-open.png)
 
 ## Recommendations / Mitigations
 

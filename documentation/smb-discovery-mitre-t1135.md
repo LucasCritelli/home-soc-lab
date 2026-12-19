@@ -15,7 +15,7 @@ The SMB enumeration attempt was blocked because TCP/445 was filtered by the Wind
 
 Nmap SMB scan output showing TCP/445 filtered (`microsoft-ds`), with no shares returned.
 
-![Nmap SMB scan showing TCP/445 filtered](screenshots/documentationprints/nmap-smb-445-filtered.png)
+![Nmap SMB scan showing TCP/445 filtered](screenshots/nmap-smb-445-filtered.png)
 
 ## Conclusion
 
